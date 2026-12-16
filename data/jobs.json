@@ -378,6 +378,175 @@
   },
   {
     "source": "github:SimplifyJobs",
+    "company": "KLA",
+    "title": "AI Engineer Intern",
+    "location": "Ann Arbor, MI",
+    "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821",
+    "posted_at": "2026-10-13T00:00:00+00:00",
+    "external_id": "github:SimplifyJobs:5641eed2-7dd2-4dc6-8834-2db9066a87f3",
+    "category": "AI Engineering",
+    "id": "github:SimplifyJobs:5641eed2-7dd2-4dc6-8834-2db9066a87f3",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:SimplifyJobs",
+    "company": "Johnson & Johnson",
+    "title": "Quality Data Science Co-op",
+    "location": "Cincinnati, OH",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629",
+    "posted_at": "2026-10-19T00:00:00+00:00",
+    "external_id": "github:SimplifyJobs:c9f2736c-ca54-46f8-98a1-81570a3bd159",
+    "category": "Data Science",
+    "id": "github:SimplifyJobs:c9f2736c-ca54-46f8-98a1-81570a3bd159",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:SimplifyJobs",
+    "company": "T-Mobile",
+    "title": "AI Engineering Intern",
+    "location": "Overland Park, KS",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
+    "posted_at": "2026-12-16T00:00:00+00:00",
+    "external_id": "github:SimplifyJobs:d0202b6d-7061-4904-82ea-2dc5301607f0",
+    "category": "AI Engineering",
+    "id": "github:SimplifyJobs:d0202b6d-7061-4904-82ea-2dc5301607f0",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:SimplifyJobs",
+    "company": "Superhuman",
+    "title": "Machine Learning Research Intern",
+    "location": "Toronto, ON, Canada; NYC",
+    "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true",
+    "posted_at": "2026-12-16T00:00:00+00:00",
+    "external_id": "github:SimplifyJobs:2867802e-39c2-4901-8fbf-db5ecb9edf66",
+    "category": "Machine Learning",
+    "id": "github:SimplifyJobs:2867802e-39c2-4901-8fbf-db5ecb9edf66",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:SimplifyJobs",
+    "company": "Nokia",
+    "title": "Machine Learning & AI Intern",
+    "location": "New Providence, NJ",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+    "posted_at": "2026-12-16T19:57:07+00:00",
+    "external_id": "github:SimplifyJobs:f00d58ab-c709-4e09-ab98-8728737e9f8b",
+    "category": "Machine Learning",
+    "id": "github:SimplifyJobs:f00d58ab-c709-4e09-ab98-8728737e9f8b",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:SimplifyJobs",
+    "company": "Barracuda Networks",
+    "title": "Data Engineer Intern",
+    "location": "Campbell, CA",
+    "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
+    "posted_at": "2026-12-16T19:57:15+00:00",
+    "external_id": "github:SimplifyJobs:9a819415-9ae8-48b6-9f55-a2e29f9b264c",
+    "category": "Data Engineering",
+    "id": "github:SimplifyJobs:9a819415-9ae8-48b6-9f55-a2e29f9b264c",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:vanshb03",
+    "company": "Lockheed Martin",
+    "title": "Data Engineer Intern",
+    "location": "Colorado Springs, CO",
+    "url": "https://go.vansh.nyc/22C",
+    "posted_at": "2026-12-15T14:42:12+00:00",
+    "external_id": "github:vanshb03:0a8f9be1-1ebd-4f3e-8f53-2a2f789bf2ca",
+    "category": "Data Engineering",
+    "id": "github:vanshb03:0a8f9be1-1ebd-4f3e-8f53-2a2f789bf2ca",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:vanshb03",
+    "company": "Lockheed Martin",
+    "title": "Data Engineer Intern",
+    "location": "Remote; United States",
+    "url": "https://go.vansh.nyc/22J",
+    "posted_at": "2026-12-15T14:46:17+00:00",
+    "external_id": "github:vanshb03:2078e299-42c6-4c14-857a-186be86d0a3f",
+    "category": "Data Engineering",
+    "id": "github:vanshb03:2078e299-42c6-4c14-857a-186be86d0a3f",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:vanshb03",
+    "company": "Superhuman",
+    "title": "Machine Learning Research Intern",
+    "location": "Toronto, Canada; New York, NY",
+    "url": "https://go.vansh.nyc/22L",
+    "posted_at": "2026-12-16T00:00:00+00:00",
+    "external_id": "github:vanshb03:0c669868-c09f-4a9a-aabc-d89855637875",
+    "category": "Machine Learning",
+    "id": "github:vanshb03:0c669868-c09f-4a9a-aabc-d89855637875",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:vanshb03",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Data Scientist Intern",
+    "location": "Salt Lake City, UT",
+    "url": "https://go.vansh.nyc/22N",
+    "posted_at": "2026-12-16T00:00:00+00:00",
+    "external_id": "github:vanshb03:c4702995-3362-4ae2-8eac-71f250f88369",
+    "category": "Data Science",
+    "id": "github:vanshb03:c4702995-3362-4ae2-8eac-71f250f88369",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:vanshb03",
+    "company": "Barracuda Networks",
+    "title": "Data Engineer Intern",
+    "location": "Campbell, CA",
+    "url": "https://go.vansh.nyc/22P",
+    "posted_at": "2026-12-16T19:37:57+00:00",
+    "external_id": "github:vanshb03:39503af7-4182-4d27-acb6-e0fbb124d57c",
+    "category": "Data Engineering",
+    "id": "github:vanshb03:39503af7-4182-4d27-acb6-e0fbb124d57c",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:vanshb03",
+    "company": "Amazon",
+    "title": "NLP Engineer Intern, Artificial General Intelligence",
+    "location": "Boston, MA",
+    "url": "https://go.vansh.nyc/22V",
+    "posted_at": "2026-12-16T00:00:00+00:00",
+    "external_id": "github:vanshb03:1c07400c-5f7c-47f3-9d8b-0b89aa899ef9",
+    "category": "NLP",
+    "id": "github:vanshb03:1c07400c-5f7c-47f3-9d8b-0b89aa899ef9",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:vanshb03",
+    "company": "T-Mobile",
+    "title": "AI Engineering Intern",
+    "location": "Overland Park, KS",
+    "url": "https://go.vansh.nyc/22X",
+    "posted_at": "2026-12-16T00:00:00+00:00",
+    "external_id": "github:vanshb03:3787bde1-d836-4e5f-b935-68eae9eee873",
+    "category": "AI Engineering",
+    "id": "github:vanshb03:3787bde1-d836-4e5f-b935-68eae9eee873",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "source": "github:SimplifyJobs",
     "company": "Invenergy",
     "title": "Data Engineer Intern - Operations Engineering",
     "location": "Chicago, IL",
@@ -1947,7 +2116,7 @@
     "category": "Data Science",
     "id": "github:SimplifyJobs:dd1c4a71-23ca-46d2-b51f-7336af3b291d",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "source": "github:SimplifyJobs",
@@ -2350,7 +2519,7 @@
     "category": "Data Science",
     "id": "github:SimplifyJobs:c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-16"
   },
   {
     "source": "github:SimplifyJobs",
@@ -3910,7 +4079,7 @@
     "category": "AI Engineering",
     "id": "github:SimplifyJobs:f1261251-8510-4ae7-9b97-a5e245799187",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-16"
   },
   {
     "source": "github:SimplifyJobs",
@@ -3975,7 +4144,7 @@
     "category": "Data Engineering",
     "id": "github:SimplifyJobs:6c7b43f4-b15e-4ae1-8489-6a0258f733c5",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-16"
   },
   {
     "source": "github:SimplifyJobs",
@@ -3988,7 +4157,7 @@
     "category": "AI Engineering",
     "id": "github:SimplifyJobs:8fe31177-83d4-4a22-8933-38b9e57d0314",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-16"
   },
   {
     "source": "github:SimplifyJobs",
@@ -6419,7 +6588,7 @@
     "category": "Machine Learning",
     "id": "github:SimplifyJobs:2d609f21-b04d-4102-a341-b7fc2585a162",
     "first_seen": "2026-11-14",
-    "last_seen": "2026-11-29"
+    "last_seen": "2026-12-16"
   },
   {
     "source": "github:SimplifyJobs",
@@ -14799,7 +14968,7 @@
     "title": "Machine Learning Intern (Masters) - Summer 2027",
     "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
-    "posted_at": "2026-12-14T14:02:46-05:00",
+    "posted_at": "2026-12-16T08:19:30-05:00",
     "external_id": "greenhouse:doordashusa:8204111",
     "category": "Machine Learning",
     "id": "greenhouse:doordashusa:8204111",
@@ -14812,7 +14981,7 @@
     "title": "Machine Learning Intern (PhD) - Summer 2027",
     "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
-    "posted_at": "2026-12-14T14:02:46-05:00",
+    "posted_at": "2026-12-16T08:19:30-05:00",
     "external_id": "greenhouse:doordashusa:8233953",
     "category": "Machine Learning",
     "id": "greenhouse:doordashusa:8233953",
